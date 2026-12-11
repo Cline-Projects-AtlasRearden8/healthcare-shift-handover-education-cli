@@ -1,6 +1,6 @@
 [build-system]
 requires = ["setuptools>=68.0"]
-build-backend = "setuptools.backends._legacy:_Backend"
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "healthcare-shift-handover-education-cli"
@@ -8,9 +8,7 @@ version = "0.1.0"
 description = "Python CLI/template for structuring healthcare shift handover notes for educational purposes"
 readme = "README.md"
 requires-python = ">=3.9"
-license = {
-    text = "MIT License"
-}
+license = { file = "LICENSE" }
 keywords = ["healthcare", "handover", "nursing", "education", "llm"]
 classifiers = [
     "Development Status :: 3 - Alpha",

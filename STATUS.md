@@ -64,7 +64,7 @@ handover-notes summarize /path/to/handover_note.json
 
 ## Who This Is For
 
-Registered nurses and healthcare workers doing shift handovers, particularly charge nurses and educational training students. Beginner-friendly, plain English step by step. Dylan Asdale (RN turned AI author, founder of Asdale Dynamics LLC, Indiana, formed Oct 2026) — education-only AI aids, never medical advice.
+Registered nurses and healthcare workers doing shift handovers, particularly charge nurses and educational training students. Beginner-friendly, plain English step by step. Asdale Dynamics, LLC (Indiana, formed October 2026) — education-only AI aids, never medical advice.
 
 ## License
 

@@ -29,7 +29,9 @@ handover-notes summarize --input notes.json
 
 ## Who This Is For
 
-Registered nurses and healthcare workers doing shift handovers, particularly charge nurses and educational training students. Beginner-friendly, plain English step by step.
+Registered nurses and healthcare workers doing shift handovers, particularly charge nurses and educational training students. Beginner-friendly, plain English step by step. This project is developed by **Asdale Dynamics, LLC** (Indiana, formed October 2026). LLC focus: beginner-friendly AI education, books and guides, and practical tools that the LLC can publish or sell.
+
+Dylan Asdale is a registered nurse turned AI author and founder of ASDALE DYNAMICS, LLC (Indiana, formed Oct 2026). His book The Massive AI Manual and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.
 
 ## Contents
 
