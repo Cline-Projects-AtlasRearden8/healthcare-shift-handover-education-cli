@@ -1,0 +1,79 @@
+Metadata-Version: 2.4
+Name: healthcare-shift-handover-education-cli
+Version: 0.1.0
+Summary: Python CLI/template for structuring healthcare shift handover notes for educational purposes
+License: MIT License
+        
+        Copyright (c) 2026 Asdale Dynamics, LLC
+        
+        Permission is hereby granted, free of charge, to any person obtaining a copy
+        of this software and associated documentation files (the "Software"), to deal
+        in the Software without restriction, including without limitation the rights
+        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+        copies of the Software, and to permit persons to whom the Software is
+        furnished to do so, subject to the following conditions:
+        
+        The above copyright notice and this permission notice shall be included in all
+        copies or substantial portions of the Software.
+        
+        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+        SOFTWARE.
+Keywords: healthcare,handover,nursing,education,llm
+Classifier: Development Status :: 3 - Alpha
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# Healthcare Shift Handover Education CLI
+
+A Python CLI/template for structuring healthcare shift handover notes for educational purposes. Local LLM integration for summarizing key points, education-only, never medical advice.
+
+## Quick Start
+
+Copy and paste these commands to get running locally:
+
+```bash
+# 1. Install the package
+pip install -e .
+
+# 2. Run the CLI
+handover-notes
+
+# 3. Generate a handover note with prompts
+handover-notes create
+
+# 4. Summarize key points with local LLM
+handover-notes summarize --input notes.json
+```
+
+## What It Does
+
+- Guided structuring of shift handover notes with healthcare-appropriate fields
+- Local LLM summarization using OpenAI-compatible endpoints (configurable, offline-first)
+- Education-only framing — never presents content as medical advice
+- MIT-licensed, free for individual nurses and training programs to adopt
+
+## Who This Is For
+
+Registered nurses and healthcare workers doing shift handovers, particularly charge nurses and educational training students. Beginner-friendly, plain English step by step. This project is developed by **Asdale Dynamics, LLC** (Indiana, formed October 2026). LLC focus: beginner-friendly AI education, books and guides, and practical tools that the LLC can publish or sell.
+
+Dylan Asdale is a registered nurse turned AI author and founder of ASDALE DYNAMICS, LLC (Indiana, formed Oct 2026). His book The Massive AI Manual and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.
+
+## Contents
+
+- [idea.md](#ideamd) — Problem statement and verdict
+- [LICENSE](#license) — MIT License
+- [README.md](#readmemd) — This file
+- [CLI usage](#cli-usage)
+- [Development](#development)

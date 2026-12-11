@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/handover_notes/__init__.py
+src/handover_notes/cli.py
+src/handover_notes/structurer.py
+src/handover_notes/summarizer.py
+src/healthcare_shift_handover_education_cli.egg-info/PKG-INFO
+src/healthcare_shift_handover_education_cli.egg-info/SOURCES.txt
+src/healthcare_shift_handover_education_cli.egg-info/dependency_links.txt
+src/healthcare_shift_handover_education_cli.egg-info/entry_points.txt
+src/healthcare_shift_handover_education_cli.egg-info/top_level.txt
+tests/test_handover_notes.py
